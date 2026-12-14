@@ -1,0 +1,15 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+.reliefmesh_sos_db.json
+.reliefmesh_teams_db.json
+.reliefmesh_users_db.json
+.reliefmesh_voice_notes_db.json
+.reliefmesh_sessions_db.json
+.reliefmesh_audit_db.json
+.reliefmesh_priority_config.json

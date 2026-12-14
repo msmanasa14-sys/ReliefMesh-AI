@@ -1,0 +1,11 @@
+{
+  "name": "Remix ReliefMesh AI",
+  "description": "Intelligent Flood Emergency Response \u0026 Rescue Coordination platform with multilingual Citizen SOS, AI Voice Assistant, Operator Command Center, Interactive Rescue Map, Team Dispatch, Voice Notes Translation, and Admin Analytics.",
+  "requestFramePermissions": [
+    "microphone",
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
